@@ -1,0 +1,250 @@
+body {
+  overflow-x: hidden;
+}
+.backgroundimg img {
+  z-index: -10;
+  position: absolute;
+  left: 770px;
+  background-repeat: no-repeat;
+  opacity: 0.5;
+}
+
+.menu li {
+  list-style: none;
+  margin-left: auto;
+}
+.menu li a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.btn1 {
+  background-color: blue;
+  color: white;
+  width: 125px;
+  height: 43px;
+}
+i {
+  font-size: 30px;
+  font-weight: 700;
+}
+h5 span {
+  font-size: 14px;
+  font-weight: 300;
+}
+.rent p,
+h1,
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.rent h3 {
+  margin-top: 50px;
+}
+.car1 {
+  margin-left: 130px;
+}
+.car2 {
+  display: flex;
+  justify-content: end;
+}
+.herotext {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.logo1 {
+  text-align: center;
+  margin: 20px;
+  padding: 10px;
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  border: none;
+}
+.icons {
+  margin-top: 100px;
+}
+.edit2 {
+  display: flex;
+  justify-content: center;
+}
+.edit1 {
+  width: 180px;
+  height: 40px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border: 0.2px solid black;
+}
+.edit1 i {
+  size: 10px;
+  margin-left: 10px;
+}
+.test, .test2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.test p {
+  padding: 10px;
+  background-color: #e8f1fb;
+  width: 120px;
+  color: #1572d3;
+    border-radius: 5px;
+}
+.test2 p {
+  padding: 10px;
+  background-color: #e8f1fb;
+  width: 200px;
+  border: ;
+  color: #1572d3;
+    border-radius: 5px;
+}
+/* footer */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.header {
+  background-color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+.header h1 {
+  color: #333;
+  text-align: left;
+}
+.header p {
+  color: #666;
+  text-align: left;
+}
+.download-btn {
+  text-align: left;
+  background-color: #000;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  margin: 10px;
+  cursor: pointer;
+  margin-right: auto;
+  margin-left: auto;
+}
+.phone-mockup {
+  text-align: right;
+  padding: 20px;
+}
+.phone-mockup img {
+  width: 400px;
+  text-align: left;
+  padding: left;
+  height: 400px;
+}
+.footer {
+  background-color: #051c34;
+  color: #fff;
+  padding: 20px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  border: 1px solid #051c34;
+  padding: 10px;
+  text-align: left;
+}
+th {
+  background-color: #051c34;
+}
+
+footer {
+  border-top: 1px solid white;
+  background-color: #051c34;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 576px) {
+  .car2 img {
+    width: 330px;
+    padding: auto;
+    margin: auto;
+}
+}
+
+@media (max-width: 768px) {
+  .icons {
+    display: none;
+  }
+}
+@media (max-width: 576px) {
+  .logo img {
+    margin: 20px 0 20px 70px;
+    width: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .btns {
+    margin: 100px 0 0 50px;
+  }
+}
+
+@media (max-width: 576px) {
+  .herotext h1,
+  p {
+    text-align: center;
+    margin: 0;
+  }
+  .herotext img {
+    margin: auto;
+    padding: auto;
+    display: block;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .locations {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .text h5 {
+    text-align: center;
+    margin: 0 100px 0 0;
+    padding: 0px;
+  }
+}
+
+@media (max-width: 768px) {
+  .car1 img {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .backgroundimg img {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .check {
+    display: none;
+  }
+}
